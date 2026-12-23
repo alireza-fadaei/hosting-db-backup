@@ -1,0 +1,24 @@
+# Local secrets and per-machine configuration
+.env
+**/.env
+**/config.json
+*.run.json
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Build output and generated executables
+**/bin/
+**/obj/
+**/dist/
+**/dist-update/
+**/release-package/
+**/*.exe
+**/*.pdb
+
+# IDE / OS noise
+.vs/
+.idea/
+.DS_Store
+Thumbs.db

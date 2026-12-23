@@ -1,0 +1,13 @@
+{
+  "output_dir": "backups",
+  "databases": [
+    {
+      "name": "example_db",
+      "host": "localhost",
+      "username": "db_user",
+      "password": "replace-me",
+      "server_url": "https://example.com/path-to-endpoint",
+      "token": "replace-with-a-long-random-token"
+    }
+  ]
+}
